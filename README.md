@@ -72,8 +72,8 @@ Cependant, ces environnements n'ont pas tous été testés. Les retours et corre
 ### 1. Cloner le projet
 
 ```bash
-git clone <URL_DU_REPOSITORY>
-cd ia-agent
+git clone https://github.com/237Developer/AI-agent.git
+cd AI-agent
 ```
 
 ### 2. Vérifier Python
